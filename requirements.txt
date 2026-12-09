@@ -1,0 +1,4 @@
+mcp>=1.2.0,<2
+fastmcp>=2.3.0,<3
+jpype1>=1.4.1
+jaydebeapi>=1.2.3
