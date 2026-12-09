@@ -12,6 +12,12 @@ Forked from the original, updated to run on the standalone FastMCP 2.x
 library (`fastmcp>=2.3.0,<3`) instead of the FastMCP bundled inside the
 older `mcp` package. See the LICENSE for attribution.
 
+This development work was done fully offline using the
+[Agentnik](https://github.com/nikspence/agentnik) harness and the
+[Infernik](https://github.com/nikspence/infernik) inference server,
+driving a local [Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B)
+finetune.
+
 ## Key Features
 
 - **Resource Provision**: Exposes database tables and views as MCP resources
